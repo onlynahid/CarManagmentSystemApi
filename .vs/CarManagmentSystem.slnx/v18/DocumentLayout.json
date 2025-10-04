@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|solutionrelative:carmanagmentsystem\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.application\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|solutionrelative:carmanagmentsystem.application\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|solutionrelative:carmanagmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem\\carmanagmentsystem.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|solutionrelative:carmanagmentsystem\\carmanagmentsystem.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.application\\dtos\\carsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|solutionrelative:carmanagmentsystem.application\\dtos\\carsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|solutionrelative:carmanagmentsystem\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.application\\interfaces\\icarsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|solutionrelative:carmanagmentsystem.application\\interfaces\\icarsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.infrascructure\\repostories\\carsrepostories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|solutionrelative:carmanagmentsystem.infrascructure\\repostories\\carsrepostories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.domain\\entites\\cars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|solutionrelative:carmanagmentsystem.domain\\entites\\cars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.application\\carmanagmentsystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52F97FA6-3105-0761-FA0A-EE4DBD6C1AC4}|CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj|solutionrelative:carmanagmentsystem.application\\carmanagmentsystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.domain\\interfaces\\icarrepostoriy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|solutionrelative:carmanagmentsystem.domain\\interfaces\\icarrepostoriy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.infrascructure\\migrations\\20250930155151_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|solutionrelative:carmanagmentsystem.infrascructure\\migrations\\20250930155151_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.infrascructure\\carmanagmentsystem.infrascructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|solutionrelative:carmanagmentsystem.infrascructure\\carmanagmentsystem.infrascructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.infrascructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1E79309-6C84-7373-833E-4E6EDED4D14E}|CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj|solutionrelative:carmanagmentsystem.infrascructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E5F7104D-51F3-132B-7581-D41180D51DCD}|CarManagmentSystem\\CarManagmentSystem.csproj|solutionrelative:carmanagmentsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.domain\\entites\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|solutionrelative:carmanagmentsystem.domain\\entites\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|c:\\users\\azsoft\\source\\repos\\carmanagmentsystem\\carmanagmentsystem.domain\\carmanagmentsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB7A6F7E-23A0-9FC0-BB26-EEBF005CE09F}|CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj|solutionrelative:carmanagmentsystem.domain\\carmanagmentsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarManagmentSystem.http",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\CarManagmentSystem.http",
+              "RelativeDocumentMoniker": "CarManagmentSystem\\CarManagmentSystem.http",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\CarManagmentSystem.http",
+              "RelativeToolTip": "CarManagmentSystem\\CarManagmentSystem.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-01T14:18:48.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "CarManagmentSystem\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:11:39.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CarManagmentSystem\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:10:27.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarsDto.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Dtos\\CarsDto.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Application\\Dtos\\CarsDto.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Dtos\\CarsDto.cs",
+              "RelativeToolTip": "CarManagmentSystem.Application\\Dtos\\CarsDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:07:38.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Services\\Service.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Application\\Services\\Service.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Services\\Service.cs",
+              "RelativeToolTip": "CarManagmentSystem.Application\\Services\\Service.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:04:41.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\Program.cs",
+              "RelativeToolTip": "CarManagmentSystem\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAD4vyUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:39:51.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICarsService.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Interfaces\\ICarsService.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Application\\Interfaces\\ICarsService.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\Interfaces\\ICarsService.cs",
+              "RelativeToolTip": "CarManagmentSystem.Application\\Interfaces\\ICarsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:01:58.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarManagmentSystem.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj",
+              "RelativeToolTip": "CarManagmentSystem.Application\\CarManagmentSystem.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T12:01:31.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarsRepostories.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Repostories\\CarsRepostories.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Infrascructure\\Repostories\\CarsRepostories.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Repostories\\CarsRepostories.cs",
+              "RelativeToolTip": "CarManagmentSystem.Infrascructure\\Repostories\\CarsRepostories.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAADUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:55:20.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CarManagmentSystem.Infrascructure.csproj",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj",
+              "RelativeToolTip": "CarManagmentSystem.Infrascructure\\CarManagmentSystem.Infrascructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T15:49:09.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cars.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Entites\\Cars.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Domain\\Entites\\Cars.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Entites\\Cars.cs",
+              "RelativeToolTip": "CarManagmentSystem.Domain\\Entites\\Cars.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:25:57.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Infrascructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CarManagmentSystem.Infrascructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:33:46.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICarRepostoriy.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Interfaces\\ICarRepostoriy.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Domain\\Interfaces\\ICarRepostoriy.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Interfaces\\ICarRepostoriy.cs",
+              "RelativeToolTip": "CarManagmentSystem.Domain\\Interfaces\\ICarRepostoriy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:30:42.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250930155151_mig1.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Migrations\\20250930155151_mig1.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Infrascructure\\Migrations\\20250930155151_mig1.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Infrascructure\\Migrations\\20250930155151_mig1.cs",
+              "RelativeToolTip": "CarManagmentSystem.Infrascructure\\Migrations\\20250930155151_mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:51:51.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CarManagmentSystem\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem\\appsettings.Development.json",
+              "RelativeToolTip": "CarManagmentSystem\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T15:37:15.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Entites\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Domain\\Entites\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\Entites\\BaseEntity.cs",
+              "RelativeToolTip": "CarManagmentSystem.Domain\\Entites\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:26:37.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CarManagmentSystem.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj",
+              "ToolTip": "C:\\Users\\AzSoft\\source\\repos\\CarManagmentSystem\\CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj",
+              "RelativeToolTip": "CarManagmentSystem.Domain\\CarManagmentSystem.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T15:25:03.739Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\bin\Debug\net8.0\CarManagmentSystem.Application.deps.json
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\bin\Debug\net8.0\CarManagmentSystem.Application.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\bin\Debug\net8.0\CarManagmentSystem.Application.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.AssemblyInfoInputs.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.AssemblyInfo.cs
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\refint\CarManagmentSystem.Application.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\ref\CarManagmentSystem.Application.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\bin\Debug\net8.0\CarManagmentSystem.Domain.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\bin\Debug\net8.0\CarManagmentSystem.Domain.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManagmentSystem.Application.csproj.AssemblyReference.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Application\obj\Debug\net8.0\CarManag.174BD43F.Up2Date

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CarManagmentSystem.Application/1.0.0": {
+        "dependencies": {
+          "CarManagmentSystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CarManagmentSystem.Application.dll": {}
+        }
+      },
+      "CarManagmentSystem.Domain/1.0.0": {
+        "runtime": {
+          "CarManagmentSystem.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CarManagmentSystem.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CarManagmentSystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Infrascructure.deps.json
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Infrascructure.runtimeconfig.json
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Infrascructure.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Infrascructure.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Domain.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\bin\Debug\net8.0\CarManagmentSystem.Domain.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.csproj.AssemblyReference.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.AssemblyInfoInputs.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.AssemblyInfo.cs
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.csproj.CoreCompileInputs.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManag.82E24183.Up2Date
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\refint\CarManagmentSystem.Infrascructure.dll
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.pdb
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\CarManagmentSystem.Infrascructure.genruntimeconfig.cache
+C:\Users\AzSoft\source\repos\CarManagmentSystem\CarManagmentSystem.Infrascructure\obj\Debug\net8.0\ref\CarManagmentSystem.Infrascructure.dll

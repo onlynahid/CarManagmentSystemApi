@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CarManagmentSystem.Application/CarManagmentSystem.Application.csproj" />
+  <Project Path="CarManagmentSystem.Domain/CarManagmentSystem.Domain.csproj" />
+  <Project Path="CarManagmentSystem.Infrascructure/CarManagmentSystem.Infrascructure.csproj" />
+  <Project Path="CarManagmentSystem/CarManagmentSystem.csproj" />
+</Solution>
